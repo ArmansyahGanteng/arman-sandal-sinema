@@ -1,0 +1,35 @@
+{
+  "judul": "Jangan Ngemil Sandal Pas Ngantuk",
+  "suara": "vo.mp3",
+  "naskah": "naskah.txt",
+  "bahasa": "id",
+  "rasio": "9:16",
+  "fps": 30,
+  "teks": {
+    "gaya": {
+      "maks": 3,
+      "y": 0.8,
+      "aksen": "#FFD23F",
+      "kunci": ["sandal", "Arman.", "Swallow", "becek.", "sandal."]
+    }
+  },
+  "musik": {
+    "rasa": "tenang",
+    "kuat": 0,
+    "bagian": [
+      { "mulai": 0, "selesai": 4.45, "suasana": "curious", "energi": 0.55 },
+      { "mulai": 4.45, "selesai": 19.35, "suasana": "playful", "energi": 0.5 },
+      { "mulai": 19.35, "selesai": 30.9, "suasana": "tense", "energi": 0.65 },
+      { "mulai": 30.9, "selesai": 38.2, "suasana": "playful", "energi": 0.55 }
+    ],
+    "aksen": [
+      { "t": 22.3, "jenis": "sting" },
+      { "t": 34.25, "jenis": "deflate" },
+      { "t": 36.4, "jenis": "button" }
+    ]
+  },
+  "efek": { "kuat": 0, "potongan": true, "babak": true, "jarak": 4 },
+  "babak": [
+    { "film": "../../film/teras-arman", "mulai": 0, "selesai": 38.2, "dari": 0, "sampai": 38.2 }
+  ]
+}
